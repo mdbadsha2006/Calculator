@@ -1,24 +1,24 @@
-const display = document.getElementById("display");
-const buttons = document.querySelectorAll("button");
+const input = document.getElementById("input");
+const btn = document.querySelectorAll("button");
 
-buttons.forEach(function (button) {
+btn.forEach(function (button) {
   button.addEventListener("click", function () {
     if (button.textContent === "C") {
-      display.value = "";
+      input.value = "";
     } else if (button.id === "delete") {
-      display.value = display.value.slice(0, -1);
+      input.value = inpit.value.slice(0, -1);
     } else if (button.textContent === "=") {
-      let hisab = display.value
+      let hisab = input.value
         .replaceAll("×", "*")
         .replaceAll("÷", "/")
         .replaceAll("%", "/100");
       try {
-        display.value = eval(hisab);
+        input.value = eval(hisab);
       } catch {
-        display.value = "Error";
+        input.value = "Error";
       }
     } else {
-      display.value += button.textContent;
+      input.value += button.textContent;
     }
   });
 });
