@@ -1,4 +1,4 @@
-const input = document.getElementById("input");
+const input = document.querySelector("input");
 const btn = document.querySelectorAll("button");
 
 btn.forEach(function (button) {
