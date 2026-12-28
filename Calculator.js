@@ -6,7 +6,7 @@ btn.forEach(function (button) {
     if (button.textContent === "C") {
       input.value = "";
     } else if (button.id === "delete") {
-      input.value = inpit.value.slice(0, -1);
+      input.value = input.value.slice(0, -1);
     } else if (button.textContent === "=") {
       let hisab = input.value
         .replaceAll("×", "*")
