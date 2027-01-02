@@ -22,3 +22,4 @@ btn.forEach(function (button) {
     }
   });
 });
+navigator.serviceWorker.register("sw.js");
